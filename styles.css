@@ -1,0 +1,22 @@
+:root {
+    --very-dark:hsl(217, 19%, 35%);
+    --desat:hsl(214, 17%, 51%);
+    --grayish:hsl(212, 23%, 69%);
+    --light-grayish:hsl(210, 46%, 95%);
+    --attrib:hsl(228, 45%, 44%);
+}
+
+
+/*
+weight 500, 700
+Manrope
+*/
+
+.attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+
+      .attribution a {
+        color: var(--attrib);
+      }
