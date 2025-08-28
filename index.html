@@ -11,46 +11,71 @@
       href="./images/favicon-32x32.png"
     />
 
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
     <title>Frontend Mentor | Article preview component</title>
 
     <style></style>
 
     <link rel="stylesheet" href="styles.css" />
-    <script src="main.js"></script>
   </head>
   <body>
     <main class="main-card">
-      <div class="product-image">
+      <div class="picture">
         <img
-          alt="Image of green bedside wardrobe with framed images and
-        decorative vase placed on it"
+          class="wardrobe"
+          alt="Image of green bedside wardrobe"
           src="./images/drawers.jpg"
         />
       </div>
+
       <div class="description">
-        <p>
-          Shift the overall look and feel by adding these wonderful touches to
-          furniture in your home Ever been in a room and felt like something was
-          missing? Perhaps it felt slightly bare and uninviting. I’ve got some
-          simple tips to help you make any room feel complete.
-        </p>
-        <div class="profile-section">
-          <strong>Michelle Appleton</strong> 28 Jun 2020
-          <button type="button" name="Share Button">
-            <img
-              alt="Share Arrow. Click to Share"
-              src="./images/icon-share.svg"
-            />
-          </button>
+        <h1>
+          <strong>
+            Shift the overall look and feel by adding these wonderful touches to
+            furniture in your home.
+          </strong>
+        </h1>
+        <h2>
+          Ever been in a room and felt like something was missing? Perhaps it
+          felt slightly bare and uninviting. I’ve got some simple tips to help
+          you make any room feel complete.
+        </h2>
+      </div>
+
+      <div class="cardone" id="one">
+        <div class="user-info">
+          <img
+            src="images/avatar-michelle.jpg"
+            alt="avatar image"
+            class="profile-image"
+          />
+
+          <div class="text-content">
+            <span class="user-name">Michelle Appleton</span>
+            <span class="date">28 Jun 2020</span>
+          </div>
         </div>
+
+        <button class="share-icon" id="sharebtn">
+          <i class="fa-solid fa-share"></i>
+        </button>
       </div>
     </main>
-    <div class="share-pane">
-      <p>SHARE</p>
-      <img alt="Share to Facebook" src="./images/icon-facebook.svg" />
-      <img alt="Share to Twitter" src="./images/icon-twitter.svg" />
-      <img alt="Share to Pinterest" src="./images/icon-pinterest.svg" />
-      <img alt="Share Button" src="./images/icon-share.svg" />
+    <div class="cardtwo" id="two">
+      <div class="info"><p>SHARE</p></div>
+
+      <div class="icons">
+        <img alt="Share to Facebook" src="/images/icon-facebook.svg" />
+        <img alt="Share to Twitter" src="/images/icon-twitter.svg" />
+        <img alt="Share to Pinterest" src="/images/icon-pinterest.svg" />
+      </div>
+      <button class="share-content">
+        <img alt="Share Button" class="share-2" src="./images/icon-share.svg" />
+      </button>
     </div>
     <div class="attribution">
       Challenge by
@@ -58,5 +83,7 @@
         >Frontend Mentor</a
       >. Coded by <a href="#">harold</a>.
     </div>
+
+    <script src="main.js"></script>
   </body>
 </html>

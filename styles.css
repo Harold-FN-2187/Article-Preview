@@ -12,11 +12,180 @@ weight 500, 700
 Manrope
 */
 
-.attribution {
-        font-size: 11px;
-        text-align: center;
-      }
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  font-size: 13px;
+  padding: 50px;
+  
+}
 
-      .attribution a {
-        color: var(--attrib);
-      }
+.main-card {
+  background-color: white;
+  border-radius: 10px;
+  border: 5px solid var(--light-grayish);
+  box-shadow: 20px 20px 15px firebrick;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 200px auto auto;
+  overflow: hidden;
+  grid-template-areas: 
+  "Picture"
+  "Description"
+  "Links";
+
+}
+
+.picture {
+ /* background-color: firebrick; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wardrobe {
+ height: 200px;
+ width: 100%;
+ object-fit: cover;
+
+}
+
+.description {
+  /* background-color: brown; */
+  margin:1rem;
+  grid-area: Description;
+}
+
+.description h1 {
+  font-weight: 400 ;
+  color:var(--very-dark);
+}
+
+.description h2 {
+  font-weight: 300;
+  color:var(--very-dark);
+}
+
+
+
+
+
+
+
+
+.attribution {
+  font-size: 20px;
+  text-align: center;
+
+}
+
+.attribution a {
+  color: var(--attrib);
+}
+
+.cardone {
+  display: flex; 
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem;
+  background-color: gainsboro;
+  padding:10px;
+}
+
+.text-content {
+  display: flex; 
+  flex-direction: column; 
+  justify-content: center;
+  margin-inline-start: 10px;
+  color:var(--very-dark);
+}
+
+.profile-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.user-info {
+  display: flex; 
+  align-items: center; 
+  flex-grow: 1;
+  
+}
+
+
+
+.user-name {
+  font-weight: 700;
+}
+
+.date {
+  font-weight: 500;
+}
+
+.share-icon {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--light-grayish);
+  border-radius: 50%;
+  border: none;
+  color:var(--very-dark);
+}
+
+.cardtwo {
+  display: flex; 
+  justify-content: space-between;
+  align-items: center;
+  margin: 1rem;
+  background-color: var(--very-dark);
+  padding:10px;
+}
+
+.cardtwo p {
+  color:var(--desat);
+}
+
+
+/* optimize color and layout on pop-out menu */
+
+
+@media (width >= 768px){
+  .main-card {
+  background-color: white;
+  border: 2px solid var(--light-grayish);
+  border-radius: 10px;
+  box-shadow: 20px 20px 15px var(--light-grayish);
+  display: grid;
+  grid-template-columns:1fr 2fr;
+  grid-template-rows: 300px ;
+  overflow: hidden;
+  grid-template-areas: 
+  "Picture Description"
+  "Picture Links";
+  max-width: 780px;
+  max-height: 500px;
+
+}
+
+.picture {
+  grid-area: Picture;
+  background-color: firebrick;
+}
+
+.wardrobe {
+  max-width: 100%;
+  height: 100%;
+  object-fit:cover;
+
+
+}
+
+.description {
+  padding: 20px;
+}
+}
