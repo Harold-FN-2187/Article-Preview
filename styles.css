@@ -7,10 +7,6 @@
 }
 
 
-/*
-weight 500, 700
-Manrope
-*/
 
 body {
   display: grid;
@@ -25,7 +21,6 @@ body {
   background-color: white;
   border-radius: 10px;
   border: 5px solid var(--light-grayish);
-  box-shadow: 20px 20px 15px firebrick;
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: 200px auto auto;
@@ -38,8 +33,7 @@ body {
 }
 
 .picture {
- /* background-color: firebrick; */
-  display: flex;
+  display:flex;
   justify-content: center;
   align-items: center;
 }
@@ -52,7 +46,6 @@ body {
 }
 
 .description {
-  /* background-color: brown; */
   margin:1rem;
   grid-area: Description;
 }
@@ -66,10 +59,6 @@ body {
   font-weight: 300;
   color:var(--very-dark);
 }
-
-
-
-
 
 
 
@@ -124,6 +113,9 @@ body {
   font-weight: 500;
 }
 
+
+
+
 .share-icon {
   width: 32px;
   height: 32px;
@@ -134,20 +126,88 @@ body {
   background-color: var(--light-grayish);
   border-radius: 50%;
   border: none;
-  color:var(--very-dark);
+  color: var(--desat);
+  z-index: 20; 
 }
 
-.cardtwo {
-  display: flex; 
-  justify-content: space-between;
-  align-items: center;
-  margin: 1rem;
+
+.share-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.share-popup 
+{
   background-color: var(--very-dark);
-  padding:10px;
+  position:absolute;
+  align-items: center;
+  z-index: 10;
+  left: calc(100% - 170px);
+  top: 50%;
+  transform: translateY(-180%);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  /* white-space: nowrap; */
+  box-shadow:0 4px 10px rgba(0, 0, 0, 0.3);
+  display: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
 }
 
-.cardtwo p {
-  color:var(--desat);
+
+.share-popup.visible {
+    display: flex;
+    align-items: center;
+    opacity: 1;
+}
+
+
+.share-popup::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+
+    /* Arrow position: Left side, vertically centered */
+    top: 50%;
+    left: 80%; 
+    transform: translateY(150%);
+
+    /* Triangle shape using borders */
+
+    border-top: 10px solid var(--very-dark);
+    border-bottom: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-left: 10px solid transparent;
+
+
+}
+
+.share-text {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-right: 15px;
+    padding-right: 10px;
+    border-right: 1px solid rgba(255, 255, 255, 0.3); 
+    color: var(--grayish); 
+}
+
+.fab {
+    color: white;
+    font-size: 16px;
+    margin: 0 8px;
+    text-decoration: none;
+    transition: color 0.2s;
+    font-weight: bold;
+}
+
+.share-popup.visible + .share-icon,
+.share-icon:hover {
+    background-color: var(--desat);
+    color: white;
 }
 
 
@@ -156,6 +216,7 @@ body {
 
 @media (width >= 768px){
   .main-card {
+  position:relative;
   background-color: white;
   border: 2px solid var(--light-grayish);
   border-radius: 10px;
@@ -174,7 +235,6 @@ body {
 
 .picture {
   grid-area: Picture;
-  background-color: firebrick;
 }
 
 .wardrobe {

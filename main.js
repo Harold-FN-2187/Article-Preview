@@ -1,26 +1,21 @@
-document.addEventListener("DOMContentLoaded", (event) => {
-  //   const isMobile = window.matchMedia("(max-width: 600px)");
-  const toShare = document.getElementById("sharebtn");
-  const div = document.getElementById("one");
-  const newDiv = document.getElementById("two");
+document.addEventListener("DOMContentLoaded", () => {
+  const shareButton = document.getElementById("sharebtn");
+  const sharePopup = document.getElementById("share-popup");
+  const shareWrapper = document.querySelector(".share-wrapper");
 
-  toShare.addEventListener("click", () => {
-    console.log("Clicked");
+  shareButton.addEventListener("click", () => {
+    console.log("clicked");
 
-    div.replaceWith(newDiv);
+    sharePopup.classList.toggle("visible");
   });
 
-  //   function handleMobileChange(e) {
-  //     if (e.matches) {
-  //       console.log("Mobile view detected!");
-  //     } else {
-  //       console.log("Desktop view detected!");
-  //     }
-  //   }
+  document.addEventListener("click", (event) => {
+    const isClickOutside = !shareWrapper.contains(event.target);
 
-  //   function shareClick() {
-  //     console.log("Button Clicked ");
-  //   }
-
-  //   handleMobileChange(isMobile);
+    if (isClickOutside && sharePopup.classList.contains("visible")) {
+      sharePopup.classList.remove("visible");
+    }
+  });
 });
+
+// share-wrapper, share-popup, sharebtn
