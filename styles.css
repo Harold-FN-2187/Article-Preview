@@ -7,23 +7,28 @@
 }
 
 
+* {
+    font-family: Manrope,sans-serif;
+    font-size: 1.20rem;
+}
+
 
 body {
   display: grid;
   place-items: center;
   min-height: 100vh;
-  font-size: 13px;
-  padding: 50px;
+  font-size: 0.813rem;
+  padding: 3.125rem;
   
 }
 
 .main-card {
   background-color: white;
-  border-radius: 10px;
-  border: 5px solid var(--light-grayish);
+  border-radius: 0.625rem;
+  border: 0.313rem solid var(--light-grayish);
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-rows: 200px auto auto;
+  grid-template-rows: 12.5rem auto auto;
   overflow: hidden;
   grid-template-areas: 
   "Picture"
@@ -39,7 +44,7 @@ body {
 }
 
 .wardrobe {
- height: 200px;
+ height: 12.5rem;
  width: 100%;
  object-fit: cover;
 
@@ -64,7 +69,7 @@ body {
 
 
 .attribution {
-  font-size: 20px;
+  font-size: 1.25rem;
   text-align: center;
 
 }
@@ -78,21 +83,21 @@ body {
   justify-content: space-between;
   align-items: center;
   margin: 1rem;
-  background-color: gainsboro;
-  padding:10px;
+  background-color: wheat;
+  padding:0.625rem;
 }
 
 .text-content {
   display: flex; 
   flex-direction: column; 
   justify-content: center;
-  margin-inline-start: 10px;
+  margin-inline-start: 0.625rem;
   color:var(--very-dark);
 }
 
 .profile-image {
-  width: 50px;
-  height: 50px;
+  width: 3.125rem;
+  height: 3.125rem;
   border-radius: 50%;
 }
 
@@ -118,8 +123,8 @@ body {
 
 
 .share-icon {
-  width: 32px;
-  height: 32px;
+  width: 2rem;
+  height: 2rem;
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -143,14 +148,14 @@ body {
   position:absolute;
   align-items: center;
   z-index: 10;
-  left: calc(100% - 170px);
+  left: calc(100% - 10.625rem);
   top: 50%;
   transform: translateY(-180%);
   color: white;
-  padding: 10px 15px;
-  border-radius: 8px;
+  padding: 0.625rem 0;
+  border-radius: 0.5rem;
   /* white-space: nowrap; */
-  box-shadow:0 4px 10px rgba(0, 0, 0, 0.3);
+  box-shadow:0 0.25rem 0.625rem rgba(0, 0, 0, 0.3);
   display: none;
   opacity: 0;
   transition: opacity 0.3s ease;
@@ -177,29 +182,29 @@ body {
 
     /* Triangle shape using borders */
 
-    border-top: 10px solid var(--very-dark);
-    border-bottom: 10px solid transparent;
-    border-right: 10px solid transparent;
-    border-left: 10px solid transparent;
+    border-top: 0.625rem solid var(--very-dark);
+    border-bottom: 0.625rem solid transparent;
+    border-right: 0.625rem solid transparent;
+    border-left: 0.625rem solid transparent;
 
 
 }
 
 .share-text {
-    font-size: 13px;
+    font-size: 0.813rem;
     font-weight: 500;
-    letter-spacing: 3px;
+    letter-spacing: 0.188rem;
     text-transform: uppercase;
-    margin-right: 15px;
-    padding-right: 10px;
-    border-right: 1px solid rgba(255, 255, 255, 0.3); 
+    margin-right: 0.938rem;
+    padding-right: 0.625rem;
+    border-right: 0.063rem solid rgba(255, 255, 255, 0.3); 
     color: var(--grayish); 
 }
 
 .fab {
     color: white;
-    font-size: 16px;
-    margin: 0 8px;
+    font-size: 1rem;
+    margin: 0 0.5rem;
     text-decoration: none;
     transition: color 0.2s;
     font-weight: bold;
@@ -215,12 +220,12 @@ body {
 .share-options {
     background-color: firebrick; /* Darker background for expanded state */
     color: #fff;
-    gap: 15px;
+    gap: 0.938rem;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-grow: 1;
-    height: 35px;
+    height: 2.188rem;
 }
 
 .hidden {
@@ -232,22 +237,22 @@ body {
 /* optimize color and layout on pop-out menu */
 
 
-@media (width >= 768px){
+@media (width >= 48rem){
   .main-card {
   position:relative;
   background-color: white;
-  border: 2px solid var(--light-grayish);
-  border-radius: 10px;
-  box-shadow: 20px 20px 15px var(--light-grayish);
+  border: 0.125rem solid var(--light-grayish);
+  border-radius: 0.625rem;
+  box-shadow: 1.25rem 1.25rem 0.938rem var(--light-grayish);
   display: grid;
   grid-template-columns:1fr 2fr;
-  grid-template-rows: 300px ;
+  grid-template-rows: 18.75rem ;
   overflow: hidden;
   grid-template-areas: 
   "Picture Description"
   "Picture Links";
-  max-width: 780px;
-  max-height: 500px;
+  max-width: 48.75rem;
+  max-height: 31.25rem;
 
 }
 
@@ -264,6 +269,6 @@ body {
 }
 
 .description {
-  padding: 20px;
+  padding: 1.25rem;
 }
 }

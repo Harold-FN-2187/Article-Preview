@@ -1,7 +1,6 @@
 const shareButton = document.getElementById("sharebtn");
 const sharePopup = document.getElementById("share-popup");
 const shareOptions = document.getElementById("share-options");
-const UserInfo = document.getElementById("userInfo");
 const closer = document.getElementById("closer");
 const oner = document.getElementById("one");
 
