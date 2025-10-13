@@ -98,6 +98,7 @@ body {
 
 .user-info {
   display: flex; 
+  justify-content: space-between;
   align-items: center; 
   flex-grow: 1;
   
@@ -209,6 +210,23 @@ body {
     background-color: var(--desat);
     color: white;
 }
+
+
+.share-options {
+    background-color: firebrick; /* Darker background for expanded state */
+    color: #fff;
+    gap: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    height: 35px;
+}
+
+.hidden {
+  display: none;
+}
+
 
 
 /* optimize color and layout on pop-out menu */
