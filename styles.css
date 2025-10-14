@@ -83,16 +83,23 @@ body {
   justify-content: space-between;
   align-items: center;
   margin: 1rem;
-  background-color: wheat;
+  background-color:var(--light-grayish);
   padding:0.625rem;
+
+  /* new addtions */
+  padding:0.75rem 2rem 1.2rem 2rem;
+  position:relative;
+  z-index:1;
+
 }
 
 .text-content {
   display: flex; 
   flex-direction: column; 
-  justify-content: center;
-  margin-inline-start: 0.625rem;
   color:var(--very-dark);
+
+  margin-left: 1rem;
+  line-height: 1.2;
 }
 
 .profile-image {
@@ -103,20 +110,20 @@ body {
 
 .user-info {
   display: flex; 
-  justify-content: space-between;
   align-items: center; 
   flex-grow: 1;
   
 }
 
 
-
 .user-name {
   font-weight: 700;
+  font-size: 0.813rem;
 }
 
 .date {
   font-weight: 500;
+  font-size: 0.813rem;
 }
 
 
@@ -149,16 +156,15 @@ body {
   align-items: center;
   z-index: 10;
   left: calc(100% - 10.625rem);
-  top: 50%;
+  top: -80%;
   transform: translateY(-180%);
   color: white;
-  padding: 0.625rem 0;
   border-radius: 0.5rem;
-  /* white-space: nowrap; */
+  white-space: nowrap;
   box-shadow:0 0.25rem 0.625rem rgba(0, 0, 0, 0.3);
   display: none;
   opacity: 0;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.3s ease;  
 }
 
 
@@ -166,39 +172,41 @@ body {
     display: flex;
     align-items: center;
     opacity: 1;
+    transition: opacity 0.3s ease;
 }
 
 
 .share-popup::after {
     content: '';
     position: absolute;
-    width: 0;
-    height: 0;
+    width: 2px;
+    height: 2px;
 
     /* Arrow position: Left side, vertically centered */
-    top: 50%;
-    left: 80%; 
-    transform: translateY(150%);
+    top: 60%;
+    left: 75%; 
+    transform: translateY(120%);
 
     /* Triangle shape using borders */
 
     border-top: 0.625rem solid var(--very-dark);
-    border-bottom: 0.625rem solid transparent;
+    /* border-bottom: 0.625rem solid transparent; */
     border-right: 0.625rem solid transparent;
     border-left: 0.625rem solid transparent;
 
 
 }
 
-.share-text {
-    font-size: 0.813rem;
+.share-popup .share-text {
+    font-size: 0.75rem;
     font-weight: 500;
     letter-spacing: 0.188rem;
     text-transform: uppercase;
-    margin-right: 0.938rem;
+    /* margin-right: 0.938rem; */
     padding-right: 0.625rem;
+    padding-left: 0.625rem;
     border-right: 0.063rem solid rgba(255, 255, 255, 0.3); 
-    color: var(--grayish); 
+    color: var(--grayish)
 }
 
 .fab {
@@ -218,7 +226,7 @@ body {
 
 
 .share-options {
-    background-color: firebrick; /* Darker background for expanded state */
+    background-color: var(--very-dark); 
     color: #fff;
     gap: 0.938rem;
     display: flex;
@@ -226,7 +234,41 @@ body {
     align-items: center;
     flex-grow: 1;
     height: 2.188rem;
+
+    /* new additons */
+    padding:0.75rem 2rem 1.25rem;
+    border-bottom-left-radius: 0.625rem;
+    border-bottom-right-radius: 0.625rem;
 }
+
+.share-options .visible {
+  display: flex;
+}
+
+/* .visible  .share-text .share-icon */
+.share-options .share-text {
+  font-size: 0.813rem;
+  font-weight: 500 ;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--grayish);
+  margin-right: auto;
+}
+
+.share-options .close-share-options {
+  width: 2rem;
+  height: 2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--light-grayish);
+  border-radius: 50%;
+  border: none;
+  color: var(--desat);
+  z-index: 20; 
+}
+
 
 .hidden {
   display: none;
