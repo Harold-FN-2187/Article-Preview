@@ -71,9 +71,81 @@ h6 {
 }
 
 .card_header {
-  background-color: saddlebrown;
+  /* background-color: saddlebrown; */
   overflow:hidden;
   position:relative;
   flex-basis: 12.5rem;
 
+}
+
+.card_header::before {
+  content:'';
+  position: absolute;
+  inset:0;
+  background-image: url('images/drawers.jpg');
+  background-size: cover;
+  background-position: 10% 25%;
+}
+
+.card_body {
+  display: flex;
+  /* background-color: salmon; */
+  flex-direction: column;
+  padding: 2.25rem 2rem 1.25rem;
+  overflow: hidden;
+}
+
+.card_body h1 {
+  font-weight: 700;
+  color:var(--very-dark);
+  font-size: 1rem;
+  letter-spacing: 0.2px;
+}
+
+.card_body p {
+  letter-spacing: 0.12px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--desat);
+  font-size: 0.8125rem;
+  margin-block: 0.75rem 2rem;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card_author {
+  display: flex;
+  gap:1rem;
+  align-items: center;
+}
+
+
+.card-author-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.card-author-info img {
+  border-radius: 50%;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+}
+
+.card-author-name {
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.12px;
+  color:var(--very-dark);
+}
+
+.card-author-date {
+  font-weight: 500;
+  font-size: 0.8125rem;
+  letter-spacing: 0.12px;
+  color: var(--desat);
+  
 }
