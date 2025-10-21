@@ -19,33 +19,35 @@
   <body>
     <div class="container">
       <article class="card">
-        <div class="card_header"></div>
-        <div class="card_body">
+        <div class="card-header"></div>
+        <div class="card-body">
           <div class="card-title">
             <h1>
               Shift the overall look and feel by adding these wonderful touches
               to furniture in your home
             </h1>
           </div>
-          <div class="card-description">
-            <p>
-              Ever been in a room and felt like something was missing? Perhaps
-              it felt slightly bare and uninviting. I've got some simple tips to
-              help you make any room feel complete.
-            </p>
-          </div>
+
+          <p class="card-description">
+            Ever been in a room and felt like something was missing? Perhaps it
+            felt slightly bare and uninviting. I've got some simple tips to help
+            you make any room feel complete.
+          </p>
+
           <div class="card-footer">
-            <div class="card_author">
+            <div class="card-author">
+              <img
+                class="card-author-img"
+                alt="Avatar Image of Author"
+                src="/images/avatar-michelle.jpg"
+              />
               <div class="card-author-info">
-                <img
-                  alt="Avatar Image of Author"
-                  src="/images/avatar-michelle.jpg"
-                />
                 <span class="card-author-name">Michelle Appleton </span>
                 <date class="card-author-date"> 28 Jun 2020</date>
               </div>
             </div>
-            <div class="card--arrow">
+
+            <div class="card-arrow" id="open-share">
               <img aria-label="Share Article" src="/images/icon-share.svg" />
             </div>
           </div>
@@ -64,9 +66,16 @@
             ><img src="/images/icon-pinterest.svg"
           /></a>
 
-          <div class="card-arrow"><img src="images/icon-share.svg" /></div>
+          <div
+            class="card-arrow"
+            id="close-share"
+            aria-label="close Sharing options"
+          >
+            <img src="images/icon-share.svg" />
+          </div>
         </div>
       </article>
     </div>
   </body>
+  <script src="main.js"></script>
 </html>

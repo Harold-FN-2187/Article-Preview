@@ -1,36 +1,24 @@
-const shareButton = document.getElementById("sharebtn");
-const sharePopup = document.getElementById("share-popup");
-const shareOptions = document.getElementById("share-options");
-const closer = document.getElementById("closer");
-const oner = document.getElementById("one");
+const opener = document.getElementById("open-share");
+const closer = document.getElementById("close-share");
+const popup = document.querySelector(".card-share");
+const arrow = document.querySelector(".card-arrow");
 
-const smartphoneQuery = window.matchMedia("(max-width:600px)");
-
-function handleSmartClick() {
-  if (smartphoneQuery.matches) {
-    //Mobile View Logic
-    console.log("Mobile View");
-    oner.classList.add("hidden");
-    shareOptions.classList.remove("hidden");
-  } else {
-    //Desktop View Logic
-    console.log("Desktop View");
-    sharePopup.classList.toggle("visible");
-  }
+function openShare() {
+  popup.classList.add("active");
+  arrow.classList.add("active");
 }
 
-function handleCloser() {
-  if (smartphoneQuery.matches) {
-    shareOptions.classList.add("hidden");
-    oner.classList.remove("hidden");
-    console.log("Closer Clicked");
-  }
+function closeShare() {
+  popup.classList.remove("active");
+  arrow.classList.remove("active");
 }
 
-if (shareButton) {
-  shareButton.addEventListener("click", handleSmartClick);
-}
+opener.addEventListener("click", (e) => {
+  e.preventDefault();
+  popup.classList.contains("active") ? closeShare() : openShare();
+});
 
-if (closer) {
-  closer.addEventListener("click", handleCloser);
-}
+closer.addEventListener("click", (e) => {
+  e.preventDefault();
+  closeShare();
+});
