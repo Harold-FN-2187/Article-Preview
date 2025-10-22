@@ -63,7 +63,7 @@ h6 {
     background-color: white;
     overflow: hidden;
     position: relative;
-    border-radius: 5px;
+    border-radius: 0.313rem;
     display: flex;
     flex-direction: column;
     
@@ -100,7 +100,7 @@ h6 {
   font-weight: 700;
   color:var(--very-dark);
   font-size: 1rem;
-  letter-spacing: 0.2px;
+  letter-spacing: 0.013rem;
 }
 
 .card-body p {
@@ -139,14 +139,14 @@ h6 {
 .card-author-name {
   font-weight: 700;
   font-size: 13px;
-  letter-spacing: 0.12px;
+  letter-spacing: 0.018rem;
   color:var(--very-dark);
 }
 
 .card-author-date {
   font-weight: 500;
   font-size: 0.8125rem;
-  letter-spacing: 0.12px;
+  letter-spacing: 0.008rem;
   color: var(--desat);
   
 }
@@ -177,7 +177,7 @@ h6 {
   justify-content: space-between;
   gap:1rem;
   padding: 1.25rem 2rem;
-  border-radius: 0 0 10px 10px;
+  border-radius: 0 0 0.625rem 0.625rem;
   /* improv */
   position: absolute;
   bottom: 0;
@@ -203,7 +203,7 @@ h6 {
 .card-share span {
   color: var(--grayish);
   font-size: 0.8125rem;
-  letter-spacing: 5px;
+  letter-spacing: 0.313rem;
   text-transform: uppercase;
 }
 
@@ -226,8 +226,8 @@ h6 {
 
   .card-header {
     flex-basis: 17.8125rem;
-    border-top-left-radius: 5px;
-    border-bottom-left-radius: 5px;
+    border-top-left-radius: 0.313rem;
+    border-bottom-left-radius: 0.313rem;
     overflow: hidden;
   }
 
@@ -247,7 +247,7 @@ h6 {
 }
 
 .card-body h1 {
-  letter-spacing: 0.25px;
+  letter-spacing: 0.016rem;
   font-size: 1.25rem;
 }
 
@@ -267,7 +267,7 @@ h6 {
     justify-content: center;
     gap: 1rem;
     padding: 1rem 2rem;
-    border-radius: 10px;
+    border-radius: 0.625rem;
     z-index: 10;
     left:73%;
 }
