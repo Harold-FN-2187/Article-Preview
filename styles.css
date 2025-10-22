@@ -45,12 +45,12 @@ h3,
 h4,
 h5,
 h6 {
-  color:firebrick;
+  color:white;
 }
 
 
 .container {
-  background-color: peru;
+  background-color:var(--light-grayish);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -171,7 +171,7 @@ h6 {
 }
 
 .card-share {
-  background-color: powderblue;
+  background-color: var(--very-dark);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -201,7 +201,7 @@ h6 {
 }
 
 .card-share span {
-  color: var(--grayish-blue);
+  color: var(--grayish);
   font-size: 0.8125rem;
   letter-spacing: 5px;
   text-transform: uppercase;
@@ -215,41 +215,81 @@ h6 {
 
 /* responsive logic */
 
-/* @media  screen and (min-width:48em) {
+@media  screen and (min-width:48em) {
   .card {
     width:45.625rem;
+    display: flex;
     flex-direction: row;
     overflow: visible;
 
   }
 
   .card-header {
-    overflow: hidden;
-    border-top-left-radius: 10px;
-    border-bottom-left-radius:10px;
     flex-basis: 17.8125rem;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    overflow: hidden;
   }
 
-  .card-header::before {
-    background-position:0% 100%;
-  }
+  .card-header::before
+{
+  background-size: cover;
+  background-position: 0 100%;
   
-  .card-body h1 {
-    font-size: 1.25rem;
-    letter-spacing: 0.25px;
-  }
+}
 
-  .card-body p {
-    margin-block-end: 0.875rem;
-    line-height: 1.6;
-    letter-spacing: 0.2px;
-  }
+.card-body {
+  flex-basis: 27.8125rem;
+  background-color: white;
+  padding:2rem 2.5rem;
+  position: relative;
+  overflow: visible;
+}
 
-  .card-arrow {
-    background-color: powderblue;
-  }
+.card-body h1 {
+  letter-spacing: 0.25px;
+  font-size: 1.25rem;
+}
 
-  .card-share {
-   
-  }
-} */
+.card-body p {
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.card-share {
+    position: absolute;
+    bottom: 6rem;
+    inline-size: 12rem;
+    background-color: var(--very-dark);
+    color:white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    z-index: 10;
+    left:73%;
+}
+
+.card-share::after {
+  content: '';
+  background-color: var(--very-dark);
+  left: calc(50%);
+  position:absolute;
+  bottom:-10px;
+  transform:rotate(45deg);
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+}
+
+.card-share .card-arrow {
+  display: none;
+  
+}
+
+
+
+
+
+}
